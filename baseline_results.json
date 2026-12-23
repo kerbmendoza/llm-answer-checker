@@ -1,0 +1,74 @@
+[
+  {
+    "id": "pct-01",
+    "expected": 36,
+    "given": 36,
+    "passed": true
+  },
+  {
+    "id": "pct-02",
+    "expected": 15,
+    "given": 15,
+    "passed": true
+  },
+  {
+    "id": "alg-01",
+    "expected": 5,
+    "given": 5,
+    "passed": true
+  },
+  {
+    "id": "alg-02",
+    "expected": 9,
+    "given": 9,
+    "passed": true
+  },
+  {
+    "id": "geo-01",
+    "expected": 10,
+    "given": 10,
+    "passed": true
+  },
+  {
+    "id": "geo-02",
+    "expected": 28.27,
+    "given": 28.27,
+    "passed": true
+  },
+  {
+    "id": "vol-01",
+    "expected": 62.8,
+    "given": 62.8,
+    "passed": true
+  },
+  {
+    "id": "vol-02",
+    "expected": 0.576,
+    "given": 0.576,
+    "passed": true
+  },
+  {
+    "id": "sta-01",
+    "expected": 13.2,
+    "given": 13.2,
+    "passed": true
+  },
+  {
+    "id": "sta-02",
+    "expected": 15,
+    "given": 15,
+    "passed": true
+  },
+  {
+    "id": "fin-01",
+    "expected": 600,
+    "given": 600,
+    "passed": true
+  },
+  {
+    "id": "trg-01",
+    "expected": 4,
+    "given": 4,
+    "passed": true
+  }
+]

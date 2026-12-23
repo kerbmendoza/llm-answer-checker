@@ -1,0 +1,14 @@
+[
+  {"id": "pct-01", "question": "What is 15% of 240?", "answer": 36},
+  {"id": "pct-02", "question": "A price rises from 80 to 92. What is the percentage increase?", "answer": 15},
+  {"id": "alg-01", "question": "Solve for x: 3x + 7 = 22.", "answer": 5},
+  {"id": "alg-02", "question": "Solve for x: 2(x - 4) = 10.", "answer": 9},
+  {"id": "geo-01", "question": "A right triangle has legs of 6 cm and 8 cm. How long is the hypotenuse in cm?", "answer": 10},
+  {"id": "geo-02", "question": "Find the area in square metres of a circle with radius 3 m, to two decimal places.", "answer": 28.27, "tolerance": 0.01},
+  {"id": "vol-01", "question": "Find the volume in cubic metres of a cylinder with radius 2 m and height 5 m, to one decimal place.", "answer": 62.8, "tolerance": 0.05},
+  {"id": "vol-02", "question": "A rectangular footing is 1.2 m by 1.2 m by 0.4 m. What volume of concrete does it need in cubic metres?", "answer": 0.576, "tolerance": 0.001, "mock_wrong": true},
+  {"id": "sta-01", "question": "Find the mean of 4, 8, 15, 16 and 23.", "answer": 13.2},
+  {"id": "sta-02", "question": "Find the median of 4, 8, 15, 16 and 23.", "answer": 15},
+  {"id": "fin-01", "question": "What is the simple interest on 5000 at 4% a year for 3 years?", "answer": 600},
+  {"id": "trg-01", "question": "A ladder 5 m long leans against a wall with its foot 3 m from the wall. How high up the wall does it reach, in metres?", "answer": 4}
+]
